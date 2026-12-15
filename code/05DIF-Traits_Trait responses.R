@@ -21,7 +21,7 @@ dir.create(output_dir, recursive = TRUE, showWarnings = FALSE)
 
 # Import data
 dat <- read.csv(input_file, header = TRUE) %>%
-  mutate(Intensity = factor(Amount, levels = c("Wet", "Dry")),
+  mutate(Amount = factor(Amount, levels = c("Wet", "Dry")),
          Frequency = factor(Frequency, levels = c("Low", "High")),
          Composition = factor(Composition, levels = c("Conspecific", "Heterospecific")))
 
